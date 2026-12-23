@@ -1,278 +1,31 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b0d0c">
-<title>Satish Reddy — Software Engineer | Backend & AI/ML</title>
-<meta name="description" content="Satish Reddy — Software Engineer focused on backend development, Go, REST APIs, SQL, and practical AI/ML applications.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='25' font-weight='700' fill='%23d7ff45'%3ESR%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0b0d0c;--paper:#e9e5da;--muted:#9b9b91;--line:rgba(233,229,218,.16);--acid:#d7ff45;--orange:#ff7048;--blue:#67a9ff;--max:1420px}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:var(--bg);color:var(--paper);font-family:Manrope,system-ui,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.055;z-index:20;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E")}
-.cursor{position:fixed;width:11px;height:11px;border:1px solid var(--paper);border-radius:50%;pointer-events:none;z-index:50;mix-blend-mode:difference;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s}.cursor.big{width:58px;height:58px;background:var(--acid);border:0}
-.top{position:fixed;z-index:30;top:0;left:0;right:0;height:72px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;border-bottom:1px solid var(--line);backdrop-filter:blur(14px);background:rgba(11,13,12,.78)}.brand{font:13px "DM Mono";letter-spacing:.04em}.nav{position:absolute;left:50%;transform:translateX(-50%);display:flex;gap:24px;font:11px "DM Mono";text-transform:uppercase;color:#b8b8ae}.nav a:hover,.contact-links a:hover{color:var(--acid)}.visitor-stat{display:inline-flex;align-items:center;gap:8px;font:9px "DM Mono";letter-spacing:.08em;opacity:.8;white-space:nowrap}.visitor-stat i{width:5px;height:5px;border-radius:50%;background:var(--acid);box-shadow:0 0 10px var(--acid)}.visitor-stat b{font-weight:500;color:var(--paper)}
-main{position:relative}.hero{min-height:88svh;max-width:var(--max);margin:auto;padding:125px 28px 80px;display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}.hero-copy{position:relative;z-index:2}.eyebrow{font:11px "DM Mono";color:var(--acid);letter-spacing:.1em;text-transform:uppercase;margin-bottom:30px}.hero h1{font:600 clamp(42px,5vw,70px)/.96 "Space Grotesk";letter-spacing:-.06em;margin:0;max-width:850px}.hero h1 span{display:block}.outline{color:transparent;-webkit-text-stroke:1px #d9d6cb}.hero-bottom{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-top:42px;max-width:800px}.hero-intro{font-size:15px;line-height:1.7;max-width:480px;color:#c5c3ba;margin:0}.availability{font:10px/1.9 "DM Mono";color:#92938b;text-transform:uppercase;white-space:nowrap}.hero-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.hero-btn{border:1px solid var(--line);padding:12px 16px;font:10px "DM Mono";text-transform:uppercase;transition:.25s}.hero-btn:hover{border-color:var(--acid);color:var(--acid);transform:translateY(-2px)}
-.profile-stage{height:500px;position:relative;display:grid;place-items:center}.profile-frame{position:relative;width:min(31vw,370px);aspect-ratio:4/5;border:1px solid rgba(215,255,69,.45);padding:10px;transform:rotate(2deg);animation:float 5s ease-in-out infinite}.profile-frame:before{content:"";position:absolute;inset:-15px;border:1px solid rgba(103,169,255,.22);transform:rotate(-5deg)}.profile-frame:after{content:"";position:absolute;inset:-30px;border-radius:50%;background:radial-gradient(circle,rgba(215,255,69,.12),transparent 62%);filter:blur(10px);z-index:-1}.profile-frame img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.88) contrast(1.05)}.profile-fallback{display:none;position:absolute;inset:10px;place-items:center;background:radial-gradient(circle at 50% 35%,#293020,#111510 68%);color:var(--acid);font:600 clamp(60px,9vw,110px) "Space Grotesk";letter-spacing:-.08em}.profile-scan{position:absolute;left:10px;right:10px;height:2px;top:10px;background:linear-gradient(90deg,transparent,var(--acid),transparent);box-shadow:0 0 18px rgba(215,255,69,.5);animation:scan 3.8s ease-in-out infinite;z-index:2}.profile-dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 16px var(--acid)}.d1{top:12%;right:8%}.d2{bottom:17%;left:4%;background:var(--blue);box-shadow:0 0 16px var(--blue)}.profile-label{position:absolute;bottom:3%;right:0;font:10px "DM Mono";color:#7d7e75;text-transform:uppercase;letter-spacing:.08em}
-@keyframes float{0%,100%{transform:rotate(2deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-9px)}}@keyframes scan{0%,100%{top:10px;opacity:.2}50%{top:calc(100% - 12px);opacity:.9}}
-.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;color:#77786f;font:10px "DM Mono";padding:14px 0}.marquee-track{display:inline-block;animation:marquee 30s linear infinite}.marquee b{color:var(--acid);font-weight:400;margin:0 30px}@keyframes marquee{to{transform:translateX(-50%)}}
-.section{max-width:var(--max);margin:auto;padding:105px 28px}.section-head{display:grid;grid-template-columns:120px 1fr;gap:30px;border-top:1px solid var(--line);padding-top:20px;margin-bottom:65px}.num{font:11px "DM Mono";color:#77786f}.section-title{font:500 clamp(36px,4.5vw,60px)/.94 "Space Grotesk";letter-spacing:-.06em;margin:0}
-.project{border-top:1px solid var(--line);padding:34px 0 76px;display:grid;grid-template-columns:75px 1fr 1.15fr;gap:28px;align-items:start;position:relative}.project:last-child{border-bottom:1px solid var(--line)}.pnum{font:13px "DM Mono";color:var(--acid)}.pinfo h3{font:500 clamp(27px,2.8vw,42px)/.98 "Space Grotesk";letter-spacing:-.055em;margin:0 0 20px}.type{font:10px/1.7 "DM Mono";text-transform:uppercase;color:#85867d}.pdesc{color:#bdbbb2;font-size:13px;line-height:1.8;max-width:440px;margin:25px 0 0}.pmeta{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.tag{font:9px "DM Mono";border:1px solid #30322e;border-radius:99px;padding:6px 9px;color:#b5b3a9}.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:26px;font:10px "DM Mono"}.links a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#777}.links a:hover{color:var(--acid);text-decoration-color:var(--acid)}.visual{height:390px;overflow:hidden;position:relative;background:#151714;border:1px solid #292c27}.visual .scan{position:absolute;inset:0;background:linear-gradient(transparent 49%,rgba(215,255,69,.08) 50%,transparent 51%);background-size:100% 12px;opacity:.5;pointer-events:none}.visual svg{width:100%;height:100%;display:block;transition:transform .6s}.visual:hover svg{transform:scale(1.035)}.vlabel{position:absolute;top:14px;left:14px;font:9px "DM Mono";color:#a9aaa1}.vlabel b{color:var(--acid);font-weight:400}.corner{position:absolute;bottom:14px;right:14px;font:9px "DM Mono";color:#85867d}.project:nth-of-type(2) .visual{transform:translateY(22px)}.project:nth-of-type(3) .visual{transform:translateY(-10px)}
-.read-more{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:none;border:0;border-bottom:1px solid #555;color:var(--acid);padding:0 0 5px;cursor:pointer;font:10px "DM Mono";text-transform:uppercase}.read-more:hover{color:#fff;border-color:var(--acid)}.more-info{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .4s,opacity .3s}.more-info>div{overflow:hidden}.project.expanded .more-info{grid-template-rows:1fr;opacity:1}.more-info p{color:#92938b;font-size:12px;line-height:1.75;margin:16px 0 0;max-width:440px}.read-more .less-label{display:none}.project.expanded .read-more .more-label{display:none}.project.expanded .read-more .less-label{display:inline}
-.projects-more-wrap{display:flex;justify-content:center;padding:24px 0;border-top:1px solid var(--line)}.projects-more{background:transparent;color:var(--paper);border:1px solid #3a3d36;padding:14px 18px;cursor:pointer;font:10px "DM Mono";letter-spacing:.05em;text-transform:uppercase;display:inline-flex;align-items:center;gap:18px;transition:.25s}.projects-more b{color:var(--acid);font-size:16px;font-weight:400}.projects-more:hover{border-color:var(--acid);color:var(--acid);transform:translateY(-2px)}.secondary-projects{display:none}.secondary-projects.open{display:block}.projects-less-wrap{display:none}
-.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:90px}.about-copy{font-size:clamp(15px,1.35vw,18px);line-height:1.9}.about-copy p{margin:0 0 22px}.about-copy em{color:var(--acid);font-style:normal}.facts{border-top:1px solid var(--line)}.fact{padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:12px}.fact span:first-child{color:#777870;font:9px "DM Mono";text-transform:uppercase}.fact span:last-child{text-align:right}.stack{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.stack-item{background:var(--bg);padding:23px;min-height:120px}.stack small{display:block;color:#77786f;font:9px "DM Mono";margin-bottom:17px}.stack p{margin:0;font-size:13px;line-height:1.7}
-.company-group{border-top:1px solid var(--line);margin-bottom:35px}.company-group-head{display:grid;grid-template-columns:150px 1fr;gap:30px;align-items:center;padding:27px 0 12px}.company-period,.exp-date{font:10px/1.8 "DM Mono";color:#85867d}.company-name h3{font:500 25px "Space Grotesk";margin:0 0 7px}.exp-company{font:10px "DM Mono";color:var(--acid);text-transform:uppercase}.exp{display:grid;grid-template-columns:150px 1fr 1fr;padding:25px 0;gap:30px;border-top:1px solid rgba(233,229,218,.08)}.exp h4{font:500 22px "Space Grotesk";margin:0 0 7px}.exp ul{margin:0;padding-left:18px;color:#b0afa6;font-size:12px;line-height:1.85}.exp li{margin-bottom:4px}
-.ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.ach{background:var(--bg);padding:28px;min-height:180px}.ach strong{font:500 40px "Space Grotesk";display:block;margin-bottom:14px}.ach p{color:#92938b;font-size:12px;line-height:1.7;margin:0}
-.contact{min-height:75svh;display:flex;flex-direction:column;justify-content:space-between}.contact-title{font:500 clamp(55px,7.2vw,96px)/.82 "Space Grotesk";letter-spacing:-.075em;margin:0}.contact-title span{color:transparent;-webkit-text-stroke:1px #d9d6cb}.contact-wrap{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;margin-top:45px}.contact-copy>p{font-size:17px;line-height:1.7;color:#c5c3ba;max-width:420px}.contact-links{display:flex;flex-direction:column;gap:13px;margin-top:30px;font:10px "DM Mono";text-transform:uppercase;color:#9b9b91}.contact-form{border:1px solid var(--line);padding:26px;background:rgba(255,255,255,.018)}#cForm{display:flex;flex-direction:column;gap:19px}.frow{display:grid;grid-template-columns:1fr 1fr;gap:18px}.fg{display:flex;flex-direction:column;gap:8px}.fg label{font:9px "DM Mono";color:#85867d;letter-spacing:.08em}.fg input,.fg textarea{width:100%;border:0;border-bottom:1px solid rgba(233,229,218,.18);background:transparent;color:var(--paper);padding:11px 0;font:13px Manrope;outline:none;border-radius:0}.fg input:focus,.fg textarea:focus{border-color:var(--acid)}.fg textarea{min-height:110px;resize:vertical}.fg input::placeholder,.fg textarea::placeholder{color:#555850}.fbtn{align-self:flex-start;border:1px solid var(--acid);background:var(--acid);color:#0b0d0c;padding:12px 17px;font:10px "DM Mono";font-weight:600;cursor:pointer}.fbtn:disabled{opacity:.55;cursor:wait}.fsuccess,.ferror{display:none;font:10px "DM Mono"}.fsuccess{color:var(--acid)}.ferror{color:var(--orange)}.footer{padding:20px 28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font:9px "DM Mono";color:#77786f;text-transform:uppercase}
-.reveal{opacity:0;transform:translateY(25px);transition:opacity .75s ease,transform .75s ease}.reveal.on{opacity:1;transform:none}
-@media(max-width:900px){.nav{display:none}.hero{grid-template-columns:1fr;padding-top:115px;gap:25px}.profile-stage{height:360px;order:-1}.profile-frame{width:235px}.hero h1{font-size:clamp(43px,10vw,76px)}.hero-bottom{display:block}.availability{margin-top:20px}.section{padding:80px 20px}.section-head{grid-template-columns:65px 1fr;margin-bottom:42px}.project{grid-template-columns:42px 1fr;gap:18px;padding-bottom:55px}.pinfo{grid-column:2}.visual{grid-column:2;height:340px}.project:nth-of-type(n) .visual{transform:none}.about-grid{grid-template-columns:1fr;gap:45px}.stack{grid-template-columns:repeat(2,1fr)}.company-group-head{grid-template-columns:80px 1fr;gap:20px}.exp{grid-template-columns:80px 1fr;gap:18px}.exp ul{grid-column:2}.contact-wrap{grid-template-columns:1fr;gap:35px}.cursor{display:none}}
-@media(max-width:560px){.top{padding:0 16px}.hero{padding-left:16px;padding-right:16px}.section{padding-left:16px;padding-right:16px}.profile-stage{height:315px}.profile-frame{width:210px}.hero h1{font-size:12vw}.hero-intro{font-size:14px}.section-head{grid-template-columns:1fr;gap:12px}.section-title{font-size:44px}.project{grid-template-columns:30px 1fr;gap:13px}.pinfo h3{font-size:34px}.visual{height:270px}.stack{grid-template-columns:1fr}.ach-grid{grid-template-columns:1fr}.frow{grid-template-columns:1fr}.company-group-head{grid-template-columns:1fr;gap:8px}.exp{grid-template-columns:1fr;gap:10px}.exp ul{grid-column:1}.footer{padding:18px 16px;display:block;line-height:2}.contact-title{font-size:62px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<div class="cursor" aria-hidden="true"></div>
-<header class="top">
-  <a class="brand" href="#top" aria-label="Satish Reddy home">SR / PORTFOLIO</a>
-  <nav class="nav" aria-label="Main navigation"><a href="#work">work</a><a href="#about">about</a><a href="#experience">experience</a><a href="#contact">contact</a></nav>
-  <span class="visitor-stat"><i></i> VISITORS <b id="visitor-count">—</b></span>
-</header>
-<main id="top">
-<section class="hero">
-  <div class="hero-copy reveal">
-    <div class="eyebrow">SOFTWARE ENGINEER × BACKEND DEVELOPER</div>
-    <h1>Karri Sai Krishna <span class="outline">Naga Satish Reddy.</span></h1>
-    <div class="hero-bottom">
-      <p class="hero-intro">I build backend services, REST APIs, and practical software products. Currently working with Go, SQL, and application workflows, with a foundation in full-stack development and AI/ML.</p>
-      <div class="availability">SOFTWARE ENGINEER<br>BACKEND DEVELOPER<br>HYDERABAD · INDIA</div>
-    </div>
-    <div class="hero-actions"><a class="hero-btn" href="#work">VIEW WORK ↘</a><a class="hero-btn" href="#contact">CONTACT ↘</a></div>
-  </div>
-  <div class="profile-stage reveal"><div class="profile-frame"><div class="profile-scan"></div><img id="profile-image" src="https://res.cloudinary.com/drf5zyysx/image/upload/v1788719401/formalpic_ifhr6c.jpg" alt="Portrait of Satish Reddy" loading="eager" fetchpriority="high" decoding="async" referrerpolicy="no-referrer"><span class="profile-fallback" id="profile-fallback" aria-hidden="true">SR</span><span class="profile-dot d1"></span><span class="profile-dot d2"></span></div><div class="profile-label">PERSONAL PROFILE / SYSTEM BUILDER</div></div>
-</section>
-<div class="marquee"><div class="marquee-track">GO <b>✦</b> REST APIs <b>✦</b> SQL <b>✦</b> POSTGRESQL <b>✦</b> DOCKER <b>✦</b> PYTHON <b>✦</b> JAVA <b>✦</b> BACKEND ENGINEERING <b>✦</b> AI / ML <b>✦</b> GO <b>✦</b> REST APIs <b>✦</b> SQL <b>✦</b> POSTGRESQL <b>✦</b> DOCKER <b>✦</b> PYTHON <b>✦</b> JAVA <b>✦</b> BACKEND ENGINEERING <b>✦</b> AI / ML <b>✦</b></div></div>
-
-<section class="section" id="about">
-  <div class="section-head reveal"><div class="num">01 — ABOUT</div><h2 class="section-title">What I<br>work on.</h2></div>
-  <div class="about-grid">
-    <div class="about-copy reveal">
-      <p>I’m a <em>Software Engineer</em> with a B.Tech in Computer Science and Engineering (AI & ML), currently working as an Associate Developer at Digno Solutions. My day-to-day work includes Go-based backend development, REST APIs, SQL, debugging, and API testing.</p>
-      <p>I enjoy building reliable services and taking features from requirements through implementation and testing. I also bring experience across full-stack development, mobile applications, and machine learning — giving me a broad understanding of how complete products fit together.</p>
-    </div>
-    <div class="facts reveal">
-      <div class="fact"><span>Education</span><span>B.Tech / CSE (AI & ML)</span></div>
-      <div class="fact"><span>Graduation</span><span>May 2026</span></div>
-      <div class="fact"><span>Current focus</span><span>Go · APIs · SQL · Backend</span></div>
-      <div class="fact"><span>Problem solving</span><span>400+ LeetCode</span></div>
-      <div class="fact"><span>Base</span><span>Hyderabad, India</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="work">
-<div class="section-head reveal"><div class="num">02 — SELECTED WORK</div><h2 class="section-title">Things I<br>actually built.</h2></div>
-
-<!-- The three featured projects: Traffic, Agentic Tree, ShortLab -->
-<article class="project reveal">
-  <div class="pnum">01 / FEATURED</div>
-  <div class="pinfo">
-    <h3>Intelligent Traffic Signal System</h3>
-    <div class="type">Computer Vision / YOLOv8 / OpenCV / Python / Streamlit</div>
-    <p class="pdesc">A computer-vision system that detects and counts vehicles, estimates traffic density, and supports dynamic signal decisions instead of relying only on fixed timing cycles. The Streamlit interface helps monitor model output, and the system includes emergency-vehicle prioritization. The project reported 95.1% detection accuracy and demonstrated up to 56.25% reduction in vehicle waiting time.</p>
-    <div class="pmeta"><span class="tag">95.1% detection accuracy</span><span class="tag">Real-time dashboard</span><span class="tag">YOLOv8</span></div>
-    <div class="links"><a href="https://github.com/satishreddykarri/Traffic_Management_System" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://abhiramvarma2004-traffic-signal-ml-streamlit.hf.space/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a></div>
-    <button class="read-more" type="button" aria-expanded="false"><span class="more-label">MORE ABOUT THIS PROJECT +</span><span class="less-label">SHOW LESS −</span></button>
-    <div class="more-info"><div><p>The project uses a detection-to-decision workflow: vehicle detections are processed into traffic-density information, which informs signal timing. Emergency vehicles receive prioritization in the decision workflow. The dashboard provides a way to inspect the system's output.</p></div></div>
-  </div>
-  <div class="visual"><div class="vlabel"><b>01 / LIVE</b> ROAD MODEL</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-label="Illustration of vehicle detection on a road"><rect width="900" height="600" fill="#10130f"/><path d="M0 410L900 210M0 510L900 310" stroke="#30362b" stroke-width="95"/><path d="M0 410L900 210M0 510L900 310" stroke="#d7ff45" stroke-opacity=".22" stroke-width="2" stroke-dasharray="14 14"/><g fill="#67a9ff"><rect x="245" y="314" width="110" height="48" rx="5"/><rect x="525" y="260" width="120" height="48" rx="5"/></g><rect x="620" y="365" width="82" height="38" rx="5" fill="#ff7048"/><g fill="none" stroke="#d7ff45" stroke-width="2"><rect x="230" y="299" width="140" height="78"/><rect x="510" y="245" width="150" height="78"/><rect x="605" y="350" width="112" height="68"/></g><g fill="#d7ff45" font-family="monospace" font-size="16"><text x="230" y="290">CAR 0.96</text><text x="510" y="236">CAR 0.94</text><text x="605" y="342">EMERGENCY</text></g><circle cx="110" cy="95" r="52" fill="#20271b" stroke="#d7ff45"/><circle cx="110" cy="95" r="13" fill="#d7ff45"/><text x="50" y="185" fill="#777" font-family="monospace" font-size="13">SIGNAL / 03</text></svg><div class="corner">DETECTION → DECISION → SIGNAL</div></div>
-</article>
-
-<article class="project reveal">
-  <div class="pnum">02 / FEATURED</div>
-  <div class="pinfo">
-    <h3>Agentic Tree Data Structure Visualizer</h3>
-    <div class="type">AI Agents / LLM Workflows / Data Structures</div>
-    <p class="pdesc">An AI-powered visualizer that makes tree data structures easier to create, modify, inspect, and understand. It combines core tree operations with AI agents and LLM-powered workflows for contextual insights and step-by-step explanations. Its modular architecture separates data-structure logic from the agentic layer.</p>
-    <div class="pmeta"><span class="tag">AI Agents</span><span class="tag">LLM Workflows</span><span class="tag">Tree Structures</span></div>
-    <div class="links"><a href="https://github.com/satishreddykarri/Agentic-Tree-DataStructure-Visualizer" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div>
-    <button class="read-more" type="button" aria-expanded="false"><span class="more-label">MORE ABOUT THIS PROJECT +</span><span class="less-label">SHOW LESS −</span></button>
-    <div class="more-info"><div><p>The visualizer is organized around a tree-structure layer and an agentic assistance layer. The goal is to make operations and their effects easier to follow, while using LLM workflows to provide explanations in context.</p></div></div>
-  </div>
-  <div class="visual"><div class="vlabel"><b>02 / AGENT</b> TREE REASONING</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-label="Illustration of a tree data structure"><rect width="900" height="600" fill="#101311"/><g stroke="#30372f" stroke-width="3"><path d="M450 170L250 290M450 170L650 290M250 290L150 420M250 290L350 420M650 290L550 420M650 290L750 420"/></g><g fill="#d7ff45"><circle cx="450" cy="170" r="25"/><circle cx="250" cy="290" r="20"/><circle cx="650" cy="290" r="20"/></g><g fill="#67a9ff"><circle cx="150" cy="420" r="17"/><circle cx="350" cy="420" r="17"/><circle cx="550" cy="420" r="17"/><circle cx="750" cy="420" r="17"/></g><circle cx="450" cy="170" r="52" fill="none" stroke="#ff7048" stroke-width="2" stroke-dasharray="5 8"/><text x="405" y="115" fill="#ff7048" font-family="monospace" font-size="13">LLM AGENT</text><text x="125" y="510" fill="#777" font-family="monospace" font-size="14">CREATE → REASON → EXPLAIN → MODIFY</text></svg><div class="corner">STRUCTURE → CONTEXT → REASONING</div></div>
-</article>
-
-<article class="project reveal">
-  <div class="pnum">03 / FEATURED</div>
-  <div class="pinfo">
-    <h3>ShortLab — URL Shortener</h3>
-    <div class="type">Go / PostgreSQL / Docker / REST API</div>
-    <p class="pdesc">A URL-shortening service built with Go and PostgreSQL. ShortLab focuses on generating compact links, storing URL mappings, and redirecting visitors to their original destinations through a backend API. The development environment uses Docker Compose to run PostgreSQL alongside the application.</p>
-    <div class="pmeta"><span class="tag">Go</span><span class="tag">PostgreSQL</span><span class="tag">Docker Compose</span><span class="tag">REST API</span></div>
-    <div class="links"><a href="https://github.com/satishreddykarri/shortlab" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://shortlab-frontend.onrender.com/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a></div>
-    <button class="read-more" type="button" aria-expanded="false"><span class="more-label">MORE ABOUT THIS PROJECT +</span><span class="less-label">SHOW LESS −</span></button>
-    <div class="more-info"><div><p>The repository contains a Go backend and a PostgreSQL-backed URL mapping workflow. Docker Compose is used for local database setup. Add the public deployment URL to this project once the hosted service is available.</p></div></div>
-  </div>
-  <div class="visual"><div class="vlabel"><b>03 / SHORTLAB</b> LINK ENGINE</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg" aria-label="Illustration of a URL shortening flow"><rect width="900" height="600" fill="#101311"/><g fill="none" stroke="#343a2e" stroke-width="2"><rect x="90" y="145" width="290" height="100" rx="8"/><rect x="520" y="145" width="290" height="100" rx="8"/><rect x="315" y="365" width="270" height="100" rx="8"/></g><g fill="#d7ff45" font-family="monospace" font-size="22"><text x="135" y="205">long-url.com/...</text><text x="580" y="205">short.ly/a8K2</text></g><g fill="#9b9b91" font-family="monospace" font-size="15"><text x="170" y="285">ORIGINAL URL</text><text x="600" y="285">SHORT URL</text><text x="395" y="425">POSTGRESQL</text></g><g stroke="#67a9ff" stroke-width="3" fill="none"><path d="M380 195H510M450 245V355"/></g><path d="M495 182L510 195L495 208M435 340L450 355L465 340" fill="none" stroke="#67a9ff" stroke-width="3"/><circle cx="450" cy="300" r="17" fill="#ff7048"/><text x="425" y="305" fill="#101311" font-family="monospace" font-size="13">API</text></svg><div class="corner">CREATE → STORE → REDIRECT</div></div>
-</article>
-
-<div class="projects-more-wrap reveal" id="more-wrap"><button class="projects-more" id="projects-more" type="button" aria-expanded="false"><span>VIEW ALL PROJECTS</span><b>+</b></button></div>
-<div class="secondary-projects" id="secondary-projects">
-<article class="project reveal"><div class="pnum">04</div><div class="pinfo"><h3>Movie Recommendation System</h3><div class="type">Python / Scikit-learn / Pandas / Streamlit / ML</div><p class="pdesc">A machine-learning recommendation system built around a dataset of 4,802 movies. Python, Pandas, and Scikit-learn support data preparation, feature processing, and recommendation logic. A Streamlit interface lets users explore recommendations interactively. The project reports 96% accuracy.</p><div class="pmeta"><span class="tag">4,802 movies</span><span class="tag">96% reported accuracy</span><span class="tag">Streamlit</span></div><div class="links"><a href="https://movierecommendationdeploy.streamlit.app/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a></div></div><div class="visual"><div class="vlabel"><b>04 / MODEL</b> SIMILARITY MAP</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect width="900" height="600" fill="#111216"/><g fill="none" stroke="#41454f"><path d="M80 500L260 340L410 410L570 190L790 270M110 160L290 220L450 100L690 160L810 90"/></g><g fill="#67a9ff"><circle cx="80" cy="500" r="8"/><circle cx="260" cy="340" r="12"/><circle cx="410" cy="410" r="9"/><circle cx="570" cy="190" r="15"/><circle cx="790" cy="270" r="10"/></g><g fill="#d7ff45"><circle cx="110" cy="160" r="7"/><circle cx="290" cy="220" r="9"/><circle cx="450" cy="100" r="13"/><circle cx="690" cy="160" r="8"/><circle cx="810" cy="90" r="6"/></g><circle cx="570" cy="190" r="75" fill="none" stroke="#ff7048" stroke-width="2" stroke-dasharray="4 9"/><text x="520" y="185" fill="#ff7048" font-family="monospace" font-size="13">RECOMMEND</text></svg><div class="corner">FEATURES → SIMILARITY → RANK</div></div></article>
-<article class="project reveal"><div class="pnum">05</div><div class="pinfo"><h3>Threads Together</h3><div class="type">Java / Firebase / Google Maps / Android</div><p class="pdesc">An Android application that connects users within a 3 km radius using Java, Firebase, and Google Maps. It combines authentication, real-time location, and help-request workflows to support hyperlocal discovery and nearby assistance.</p><div class="pmeta"><span class="tag">3 km radius</span><span class="tag">Google Maps</span><span class="tag">Firebase</span></div><div class="links"><a href="https://github.com/SaiSahithPolimera/ThreadsTogether" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div></div><div class="visual"><div class="vlabel"><b>05 / LOCAL</b> 3 KM NETWORK</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect width="900" height="600" fill="#101315"/><path d="M100 130C230 90 270 210 390 160S590 110 800 200M90 410C240 360 310 480 460 390S650 330 810 430" fill="none" stroke="#263038" stroke-width="18"/><circle cx="450" cy="300" r="150" fill="none" stroke="#d7ff45" stroke-width="2" stroke-dasharray="8 8"/><g fill="#ff7048"><circle cx="450" cy="300" r="14"/><circle cx="350" cy="245" r="9"/><circle cx="550" cy="350" r="10"/><circle cx="505" cy="205" r="8"/></g><g stroke="#67a9ff" stroke-width="2"><path d="M450 300L350 245M450 300L550 350M450 300L505 205"/></g><text x="410" y="475" fill="#d7ff45" font-family="monospace" font-size="15">3 KM COMMUNITY FIELD</text></svg><div class="corner">PEOPLE → PLACE → HELP</div></div></article>
-<article class="project reveal"><div class="pnum">06</div><div class="pinfo"><h3>Task Manager</h3><div class="type">Flutter / Dart / Supabase / Authentication</div><p class="pdesc">A cross-platform task management application supporting secure sign-in, task creation, updates, completion, and progress tracking. Built with Flutter and Dart, with Supabase for authentication and data storage.</p><div class="pmeta"><span class="tag">Flutter</span><span class="tag">Supabase</span><span class="tag">CRUD</span></div><div class="links"><a href="https://github.com/satishreddykarri/task_manager" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div></div><div class="visual"><div class="vlabel"><b>06 / TASKS</b> CONTROL BOARD</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect width="900" height="600" fill="#101310"/><g fill="none" stroke="#30372b"><rect x="90" y="105" width="720" height="390" rx="8"/><path d="M90 180H810M300 180V495M570 180V495"/></g><g fill="#d7ff45"><rect x="130" y="225" width="120" height="9" rx="4"/><rect x="340" y="225" width="160" height="9" rx="4"/><rect x="610" y="225" width="110" height="9" rx="4"/></g><g fill="#67a9ff"><circle cx="170" cy="285" r="20"/><circle cx="380" cy="285" r="20"/><circle cx="650" cy="285" r="20"/></g><text x="120" y="455" fill="#777" font-family="monospace" font-size="14">AUTH → CRUD → SYNC → PROGRESS</text></svg><div class="corner">PLAN → TRACK → COMPLETE</div></div></article>
-<article class="project reveal"><div class="pnum">07</div><div class="pinfo"><h3>Blood Donation System</h3><div class="type">Node.js / Express / MongoDB / HTML / JavaScript</div><p class="pdesc">A web-based blood donation platform with user registration, authentication, donor profiles, blood-group information, and donor search. Built with Node.js and Express, MongoDB, HTML, and JavaScript.</p><div class="pmeta"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">Donor search</span></div><div class="links"><a href="https://blooddonation-m40d.onrender.com/" target="_blank" rel="noopener noreferrer">LIVE DEMO ↗</a></div></div><div class="visual"><div class="vlabel"><b>07 / DONOR</b> MATCH ENGINE</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect width="900" height="600" fill="#130f10"/><circle cx="450" cy="275" r="125" fill="none" stroke="#ff7048" stroke-width="3"/><path d="M450 175V375M350 275H550" stroke="#ff7048" stroke-width="22" stroke-linecap="round"/><g fill="#d7ff45"><circle cx="180" cy="145" r="9"/><circle cx="720" cy="150" r="9"/><circle cx="170" cy="430" r="9"/><circle cx="730" cy="425" r="9"/></g><g stroke="#67a9ff" stroke-width="2"><path d="M180 145L380 235M720 150L520 235M170 430L380 315M730 425L520 315"/></g></svg><div class="corner">REGISTER → SEARCH → CONNECT</div></div></article>
-<article class="project reveal"><div class="pnum">08</div><div class="pinfo"><h3>Human Resource Dashboard</h3><div class="type">Tableau / SQL / EDA / Data Analytics</div><p class="pdesc">An interactive HR analytics dashboard built to make workforce data easier to explore. SQL and exploratory data analysis informed the visual presentation in Tableau. The dashboard received faculty appreciation for its data-visualization presentation.</p><div class="pmeta"><span class="tag">Tableau</span><span class="tag">SQL</span><span class="tag">EDA</span></div><div class="links"><a href="https://public.tableau.com/app/profile/karri.sai.krishna.naga.satish.reddy/viz/FinalHumanResourceDashboard/HRSummary" target="_blank" rel="noopener noreferrer">TABLEAU ↗</a></div></div><div class="visual"><div class="vlabel"><b>08 / HR</b> ANALYTICS VIEW</div><div class="scan"></div><svg viewBox="0 0 900 600" xmlns="http://www.w3.org/2000/svg"><rect width="900" height="600" fill="#101215"/><g stroke="#30343b" fill="none"><rect x="80" y="90" width="740" height="420" rx="8"/><path d="M80 160H820M80 410H820M330 160V510M580 160V510"/></g><g fill="#67a9ff"><rect x="125" y="350" width="95" height="45"/><rect x="370" y="290" width="95" height="105"/><rect x="620" y="225" width="95" height="170"/></g><path d="M125 350L220 300L315 330L410 250L505 285L600 220L715 180" fill="none" stroke="#ff7048" stroke-width="3"/><text x="115" y="475" fill="#777" font-family="monospace" font-size="14">PEOPLE → METRICS → INSIGHT</text></svg><div class="corner">DATA → VISUALIZE → UNDERSTAND</div></div></article>
-<div class="projects-more-wrap projects-less-wrap" id="less-wrap"><button class="projects-more" id="projects-less" type="button"><span>SHOW FEWER PROJECTS</span><b>−</b></button></div>
-</div>
-</section>
-
-<section class="section" id="experience">
-<div class="section-head reveal"><div class="num">03 — EXPERIENCE</div><h2 class="section-title">Engineering<br>experience.</h2></div>
-<div class="company-group reveal">
-  <div class="company-group-head"><div class="company-period">JUNE 2026<br>— PRESENT</div><div class="company-name"><h3>Digno Solutions</h3><div class="exp-company">HYDERABAD, INDIA</div></div></div>
-  <div class="exp company-role"><div class="exp-date">AUG 2026<br>— PRESENT</div><div><h4>Backend Developer</h4></div><ul><li>Developing and maintaining backend services and REST APIs using Go (Golang), implementing business logic and application workflows.</li><li>Working with SQL databases for data retrieval, validation, query optimization, and database operations.</li><li>Building, testing, and debugging APIs using Postman while investigating and resolving backend issues.</li><li>Contributing to backend integrations, feature enhancements, and Git-based development workflows.</li></ul></div>
-  <div class="exp company-role"><div class="exp-date">JUNE 2026<br>— JULY 2026</div><div><h4>Associate Developer</h4></div><ul><li>Worked on backend development and application workflows using Go (Golang).</li><li>Worked with REST APIs, SQL, and Postman as part of the development process.</li><li>Contributed to debugging, API testing, database operations, and feature development while collaborating with the development team.</li></ul></div>
-</div>
-<div class="exp reveal"><div class="exp-date">APR — JUN<br>2025</div><div><h4>Flutter Developer Intern</h4><div class="exp-company">DATAVALLEY WEB SERVICES</div></div><ul><li>Developed and enhanced 2+ real-time cross-platform mobile applications using Flutter.</li><li>Worked across UI/UX, state management, API integration, performance optimization, and Git-based development.</li><li>Implemented GitHub Actions CI/CD pipelines for build, testing, and deployment workflows.</li></ul></div>
-<div class="exp reveal"><div class="exp-date">MAY — JUN<br>2024</div><div><h4>Full Stack Web Developer Intern</h4><div class="exp-company">EDUMOON</div></div><ul><li>Developed and deployed responsive web applications using the MERN stack: React, Node.js, Express, and MongoDB.</li><li>Designed and integrated RESTful APIs while optimizing application performance.</li><li>Contributed to real-world projects as part of a hands-on full-stack internship.</li></ul></div>
-</section>
-
-<section class="section" id="toolbox"><div class="section-head reveal"><div class="num">04 — TOOLBOX</div><h2 class="section-title">Technical<br>toolbox.</h2></div><div class="stack reveal">
-<div class="stack-item"><small>BACKEND</small><p>Go · REST APIs · Node.js · Express.js</p></div><div class="stack-item"><small>DATABASES</small><p>PostgreSQL · SQL · MongoDB · Firebase · Supabase</p></div><div class="stack-item"><small>PROGRAMMING</small><p>Go · Python · Java · JavaScript · Dart</p></div><div class="stack-item"><small>DEVOPS / TOOLS</small><p>Docker · Docker Compose · Git · GitHub · Postman · GitHub Actions</p></div><div class="stack-item"><small>AI / ML</small><p>Machine Learning · Computer Vision · YOLOv8 · OpenCV · Scikit-learn</p></div><div class="stack-item"><small>FRONTEND / MOBILE</small><p>React · HTML · CSS · Flutter · Android</p></div><div class="stack-item"><small>DATA / ANALYTICS</small><p>Tableau · Pandas · NumPy · EDA</p></div><div class="stack-item"><small>FOUNDATIONS</small><p>DSA · OOP · DBMS · Computer Networks</p></div>
-</div></section>
-
-<section class="section"><div class="section-head reveal"><div class="num">05 — PROOF</div><h2 class="section-title">Proof of<br>practice.</h2></div><div class="ach-grid reveal"><div class="ach"><strong>400+</strong><p>LeetCode problems solved across easy, medium, and hard problems.</p></div><div class="ach"><strong>7TH</strong><p>Ranked 7th in a competitive Machine Learning hackathon alongside senior students.</p></div><div class="ach"><strong>TABLEAU</strong><p>Received faculty appreciation for a Tableau dashboard showcased as an example of effective data visualization.</p></div></div></section>
-
-<section class="section contact" id="contact"><div class="reveal"><div class="eyebrow">06 — CONTACT</div><h2 class="contact-title">LET'S<br><span>TALK.</span></h2></div><div class="contact-wrap reveal"><div class="contact-copy"><p>Have a role, project, or technical problem worth discussing? Send me a message.</p><div class="contact-links"><a href="mailto:satishreddykarri121@gmail.com">satishreddykarri121@gmail.com ↗</a><a href="https://github.com/satishreddykarri" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/karri-sai-krishna-naga-satish-reddy-5ab5b1264/" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a><a href="resume.pdf" target="_blank" rel="noopener noreferrer">RESUME ↗</a></div></div>
-<div class="contact-form"><form id="cForm"><input type="hidden" name="access_key" value="56926a2b-1c29-4a86-af6b-822672223b51"><input type="hidden" name="from_name" value="Satish Reddy Portfolio"><input type="checkbox" name="botcheck" style="display:none"><div class="frow"><div class="fg"><label for="fname">FULL NAME</label><input type="text" id="fname" name="name" placeholder="Your name" required></div><div class="fg"><label for="femail">EMAIL</label><input type="email" id="femail" name="email" placeholder="you@example.com" required></div></div><div class="fg"><label for="fsubject">SUBJECT</label><input type="text" id="fsubject" name="subject" placeholder="Job opportunity / collaboration" required></div><div class="fg"><label for="fmsg">MESSAGE</label><textarea id="fmsg" name="message" placeholder="Write your message..." required></textarea></div><button type="submit" class="fbtn" id="sendBtn">SEND MESSAGE ↗</button><div class="fsuccess" id="fsuccess">✓ Message sent. I'll get back to you soon.</div><div class="ferror" id="ferror">Something went wrong. Please try again.</div></form></div></div></section>
-</main>
-<footer class="footer"><span>© 2026 Satish Reddy</span><span>Designed & built from scratch.</span></footer>
-<script>
-(() => {
-  // Keep the existing shared counter endpoint. If its stored value was reset,
-  // apply the known historical total as a one-time offset on this browser.
-  const visitorCount = document.getElementById('visitor-count');
-  const visitorEndpoint = 'https://abacus.jasoncameron.dev/hit/satishreddy-portfolio/page-views';
-  const historicalVisitors = 3388;
-  if (visitorCount) {
-    fetch(visitorEndpoint, {cache:'no-store'})
-      .then(response => {
-        if (!response.ok) throw new Error('Counter unavailable');
-        return response.json();
-      })
-      .then(data => {
-        const rawValue = data.value ?? data.count ?? data.total ?? data.views;
-        const currentValue = Number(rawValue);
-        if (!Number.isFinite(currentValue) || currentValue < 0) throw new Error('Invalid counter response');
-
-        let offset = 0;
-        try {
-          const storedOffset = Number(localStorage.getItem('satish-portfolio-counter-offset'));
-          if (localStorage.getItem('satish-portfolio-counter-offset') !== null && Number.isFinite(storedOffset) && storedOffset >= 0) {
-            offset = storedOffset;
-          } else {
-            offset = Math.max(0, historicalVisitors - currentValue);
-            localStorage.setItem('satish-portfolio-counter-offset', String(offset));
-          }
-        } catch (_) {
-          // If browser storage is unavailable, still never display less than the known total.
-          offset = Math.max(0, historicalVisitors - currentValue);
-        }
-        visitorCount.textContent = Math.max(historicalVisitors, currentValue + offset).toLocaleString();
-      })
-      .catch(() => {
-        visitorCount.textContent = historicalVisitors.toLocaleString() + '+';
-      });
-  }
-
-  // If the hosted portrait cannot be reached, show a deliberate initials fallback
-  // instead of the browser's broken-image icon.
-  const profileImage = document.getElementById('profile-image');
-  const profileFallback = document.getElementById('profile-fallback');
-  profileImage?.addEventListener('error', () => {
-    profileImage.style.display = 'none';
-    if (profileFallback) profileFallback.style.display = 'grid';
-  }, {once:true});
-
-  const moreButton = document.getElementById('projects-more');
-  const lessButton = document.getElementById('projects-less');
-  const secondary = document.getElementById('secondary-projects');
-  const moreWrap = document.getElementById('more-wrap');
-  const lessWrap = document.getElementById('less-wrap');
-  moreButton?.addEventListener('click', () => {
-    secondary.classList.add('open');
-    moreButton.setAttribute('aria-expanded', 'true');
-    moreWrap.style.display = 'none';
-    lessWrap.style.display = 'flex';
-    secondary.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-  });
-  lessButton?.addEventListener('click', () => {
-    secondary.classList.remove('open');
-    moreButton.setAttribute('aria-expanded', 'false');
-    moreWrap.style.display = 'flex';
-    lessWrap.style.display = 'none';
-    moreWrap.scrollIntoView({behavior:'smooth', block:'center'});
-  });
-
-  document.querySelectorAll('.read-more').forEach(button => {
-    button.addEventListener('click', () => {
-      const project = button.closest('.project');
-      const expanded = project.classList.toggle('expanded');
-      button.setAttribute('aria-expanded', String(expanded));
-    });
-  });
-
-  const cursor = document.querySelector('.cursor');
-  if (cursor && matchMedia('(pointer:fine)').matches) {
-    document.addEventListener('pointermove', e => {
-      cursor.style.left = e.clientX + 'px';
-      cursor.style.top = e.clientY + 'px';
-    });
-    document.querySelectorAll('a,button,.visual').forEach(el => {
-      el.addEventListener('mouseenter', () => cursor.classList.add('big'));
-      el.addEventListener('mouseleave', () => cursor.classList.remove('big'));
-    });
-  }
-
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('on');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {threshold:.1});
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  const form = document.getElementById('cForm');
-  const sendBtn = document.getElementById('sendBtn');
-  const success = document.getElementById('fsuccess');
-  const error = document.getElementById('ferror');
-  form?.addEventListener('submit', async event => {
-    event.preventDefault();
-    sendBtn.disabled = true;
-    sendBtn.textContent = 'SENDING…';
-    success.style.display = 'none';
-    error.style.display = 'none';
-    try {
-      const response = await fetch('https://api.web3forms.com/submit', {method:'POST', body:new FormData(form)});
-      const data = await response.json();
-      if (!data.success) throw new Error(data.message || 'Submission failed');
-      form.reset();
-      success.style.display = 'block';
-      sendBtn.textContent = 'SENT ✓';
-    } catch {
-      error.style.display = 'block';
-      sendBtn.textContent = 'SEND MESSAGE ↗';
-    } finally {
-      sendBtn.disabled = false;
-    }
-  });
-})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Satish Reddy, backend developer</title><meta name="description" content="Satish Reddy is a backend developer in Hyderabad working with Go, REST APIs and PostgreSQL. Try his projects in 3D."><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23ff3d1f'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial' font-size='30' font-weight='800' fill='white'%3ESR%3C/text%3E%3C/svg%3E"><meta name="theme-color" content="#ffffff"><link rel="stylesheet" href="base.css"><style>
+body{font-family:A,sans-serif;background:#fff;color:#101114;}#wr{height:175vh}#w{position:sticky;top:0;height:100dvh;background:#fff;perspective:1300px;overflow:hidden}#s{position:absolute;inset:0;transform-style:preserve-3d}
+.b{background:none!important;position:absolute;display:flex;align-items:center;gap:14px;padding:0 1.7vw;color:#fff;font-weight:720;letter-spacing:-.025em;white-space:nowrap;transform-style:preserve-3d;font-size:clamp(17px,1.8vw,30px);text-align:left}.b small{font-size:.66em;font-weight:500;letter-spacing:0}
+.b i{position:absolute;background:var(--c);pointer-events:none}.b .f{inset:0;overflow:hidden;transform:translateZ(-1px)}.b .f::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#ffffff59,transparent);transform:translateX(-100%);animation:run 5s infinite var(--d)}.b .u,.b .o{left:0;right:0;height:var(--th)}.b .u{bottom:100%;transform-origin:50% 100%;transform:rotateX(90deg);filter:brightness(1.35)}.b .o{top:100%;transform-origin:50% 0;transform:rotateX(-90deg);filter:brightness(.62)}.b .p,.b .q{top:0;bottom:0;width:var(--th);filter:brightness(.75)}.b .p{right:100%;transform-origin:100% 50%;transform:rotateY(-90deg)}.b .q{left:100%;transform-origin:0 50%;transform:rotateY(90deg)}@keyframes run{0%{transform:translateX(-100%)}26%,100%{transform:translateX(100%)}}.b:hover{filter:brightness(1.12)}
+#me{position:absolute;pointer-events:none}#top{position:fixed;align-items:center;left:0;right:0;top:0;padding:6px 3.9vw;background:#fff;display:flex;justify-content:space-between;font-weight:650;z-index:3}#tip{position:absolute;font-size:clamp(16px,1.35vw,20px);max-width:300px;font-family:S}
+#d{position:fixed;inset:0;z-index:9;visibility:hidden;color:#fff;overflow:auto;clip-path:inset(var(--t) var(--r) var(--b) var(--l));transition:clip-path .55s cubic-bezier(.7,0,.15,1),visibility 0s .55s}#d.on{visibility:visible;clip-path:inset(0);transition:clip-path .55s cubic-bezier(.7,0,.15,1)}
+#d .in{min-height:100%;padding:clamp(24px,6vh,64px) clamp(20px,5vw,80px) 40px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:5vw;align-content:center}#d h2{font-size:clamp(42px,6.4vw,108px);font-weight:830;font-stretch:112%;letter-spacing:-.055em;line-height:.92}#d p{font:450 19px/1.5 S;margin-top:18px;max-width:46ch}#x{position:fixed;right:18px;top:14px;z-index:2;min-height:48px;padding:0 20px;background:#101114;color:#fff;font-weight:650}
+.st{display:flex;align-items:center;min-height:54px;margin-top:8px;padding:0 16px;background:#101114;color:#fff;font-weight:600;font-size:17px;width:max-content;max-width:100%;transform:scaleX(0);transform-origin:0 50%}.on .st{animation:in .5s cubic-bezier(.2,.8,.2,1) forwards var(--d)}@keyframes in{to{transform:none}}
+@media(max-width:760px){#d .in{grid-template-columns:1fr;align-content:start;padding-top:80px}.st{margin-left:0!important}}@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition:none!important}.b .f::after{display:none}}
+:root{--hf:A;--hw:780;--ln:#101114;--fb:#f0f1f4;--bb:#ff3d1f;--bi:#fff}.sec{position:relative;padding:0 3.9vw clamp(70px,11vh,130px);overflow:hidden}.sec>h2{width:fit-content;min-width:62%;margin:0 -3.9vw 40px 0;padding:18px 26px 20px;font-size:clamp(40px,6vw,96px);font-weight:830;font-stretch:112%;letter-spacing:-.055em;line-height:1;color:#fff;transform:translateX(-110%);transition:transform .7s cubic-bezier(.16,.8,.2,1)}.sec.r>h2{margin-left:auto;transform:translateX(110%)}.sec.in>h2{transform:none}.sec p,.sec li,.sec dd{font-family:S}.sec .sk dd{font-family:A}#about>p{font-size:clamp(20px,1.9vw,28px);max-width:44ch}.facts dt{font-stretch:112%}.more a:hover{background:#ffc21a}.two{display:grid;grid-template-columns:1fr 1fr;gap:6vw}@media(max-width:760px){.two{grid-template-columns:1fr}.sec>h2{min-width:86%}}.case{position:relative;padding:14vh 3.9vw 11vh;color:var(--ink);overflow:clip;--fb:#ffffff40;--ln:var(--ink)}.case .hd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:3vw;align-items:start}.case .hd>.demo{grid-column:1}.case h2{font-size:clamp(42px,5.6vw,94px);font-weight:830;font-stretch:112%;letter-spacing:-.055em;line-height:.94}.case p{font:450 19px/1.5 S;margin-top:18px;max-width:44ch}.case .stage{grid-column:2;grid-row:1/3;position:sticky;top:76px;height:min(82vh,720px)}.case .bd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:5vw;margin-top:5vh;align-items:start}.demo{padding:22px;background:#101114;color:#fff;--bb:var(--bg);--bi:var(--ink);--fb:#ffffff14;--gn:var(--bg);--gi:var(--ink);--dl:#ffffff66}.demo h3{font-size:28px;letter-spacing:-.03em;margin-bottom:16px}.demo p{max-width:none}.nums dt{font-stretch:112%;font-size:clamp(40px,4.4vw,74px)}.case .st{transform-style:preserve-3d;min-height:50px;margin-top:9px}.case.in .st{animation:in .6s cubic-bezier(.2,.8,.2,1) forwards var(--d)}.case .why{margin-top:7vh;padding-top:26px;border-top:3px solid}.bd .nums{margin-bottom:30px}.go a{background:#101114;color:#fff;border-color:#101114}.go a:hover{background:#fff;color:#101114}@media(max-width:760px){.case{padding:80px 18px 60px}.case .hd,.case .bd{grid-template-columns:minmax(0,1fr)}.case .stage{grid-column:1;grid-row:auto;top:52px;z-index:1;background:var(--bg);height:38vh;margin:0 -18px;width:calc(100% + 36px)}.demo{margin:0 -6px;padding:18px 14px}.demo .note{font-size:15px!important}#top{padding:4px 14px}}.bd .nums{gap:14px 28px}.bd .nums dt{font-size:clamp(34px,3.7vw,64px)}#s{pointer-events:none}#s button.b{pointer-events:auto;cursor:pointer}#top>span:first-child{white-space:nowrap}@media(max-width:380px){#top{font-size:15px}#top nav{gap:10px!important}}.sec{scroll-margin-top:84px}</style></head><body><div id="top"><span>Satish Reddy</span><span id="nv"></span></div><div id="wr"><div id="w"><div id="s"></div></div></div><div id="cases"></div><div id="rest"></div><section id="d" aria-live="polite"></section>
+<script src="data.js"></script><script src="more.js"></script><script src="three.min.js"></script><script src="play.js"></script><script>{
+const s=document.getElementById('s'),d=document.getElementById('d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const job=(t,h,x,st)=>({name:t,head:h,text:x,tech:'',steps:st});
+document.getElementById('nv').innerHTML=H.nav;const CB=['#ffc21a','#ff8a1f','#00b3c4'];document.getElementById('cases').innerHTML=P.map((p,i)=>`<section class="case" id="${i?p.id:'work'}" style="--bg:${CB[i]};--ink:#101114;background:${CB[i]}"><div class="hd"><div><h2>${p.head}</h2><p>${p.text}</p><p><b>${p.tech}</b></p><div class="go">${LINKS(p)}</div></div><canvas class="stage" aria-hidden="true"></canvas>${H.demo(i).replace('>',`><h3>${p.ask}</h3>`)}</div><div class="bd">${H.nums(p)}<div>${p.steps.map((x,j)=>`<div class="st" style="margin-left:${j*6}%;--d:${j*.13}s">${x}</div>`).join('')}</div></div>${H.why(p)}</section>`).join('');
+const TC={block:'#101114',ink:'#ffffff',node:'#ffffff',lit:'#ff3d1f',edge:'#101114',label:'#101114',ground:'#f3f4f6',road:'#3a3d45',mark:'#ffffff',house:'#ffffff',win:'#2447e6',dim:'#c9d2f5',roof:'#ffffff',tag:'#101114',cars:['#ff3d1f','#2447e6','#ffc21a','#7a2df0','#101114']};document.fonts.load('800 60px A').finally(()=>document.querySelectorAll('.case').forEach((c,i)=>wire(c.querySelector('.demo'),window.Stage?Stage(c.querySelector('canvas'),i,{c:TC,font:'830 200px A',face:'A',bounce:CB[i]}):null)));
+document.getElementById('rest').innerHTML=[['about','About me','#101114',`<p>${ABOUT}</p>${H.facts}`],['more','Also built','#7a2df0',H.more],['experience','Experience','#00845a',H.jobs],['skills','Skills','#2447e6',H.skills],['contact','Start a new request','#ff3d1f',`<div class="two">${H.links}${H.form}</div>`]].map((x,i)=>`<section class="sec${i%2?' r':''}" id="${x[0]}"><h2 style="background:${x[2]}">${x[1]}</h2>${x[3]}</section>`).join('')+'<div class="foot"><span>© 2026 Satish Reddy</span><span id="vis" hidden></span></div>';{const o=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{rootMargin:'0px 0px -18% 0px'});document.querySelectorAll('.sec,.case').forEach(x=>o.observe(x))}
+const J={now:job('Digno Solutions','Backend developer','Since June 2026, in Hyderabad. I build and maintain Go services and REST APIs, work on SQL queries, and fix what breaks.',['Requirement comes in','Go handler and business logic','SQL query and validation','Tested in Postman','Reviewed in Git','Feature released']),deg:job('B.Tech','Computer science, AI & ML','Graduated in 2026 with a CGPA of 8.82. More than 400 LeetCode problems solved, and 7th place in a machine learning hackathon.',['Data structures','Databases','Networks','Machine learning','400+ LeetCode problems','Graduated 2026']),edu:job('Edumoon','Full stack web developer intern','May to June 2024. Built and deployed responsive apps with React, Node.js, Express and MongoDB, with REST APIs behind them.',['React pages','Express routes','REST APIs','MongoDB','Deployed']),dv:job('Datavalley','Flutter developer intern','April to June 2025. Improved real-time mobile apps in Flutter and set up GitHub Actions to build, test and deploy them.',['Flutter screens','State management','API integration','GitHub Actions','Deployed'])};
+//      label, note, colour, ink, data | desktop l t w h | phone l t w h | depth
+const B=[['Trace my work','','#101114','#fff',null,[3.9,13,97,13],[0,9,100,10],-60],['B.Tech, CSE','AI & ML','#2447e6','#fff',J.deg,[23,27.5,72,10],[14,20.5,86,7.5],-110],['Edumoon','Intern, 2024','#7a2df0','#fff',J.edu,[10.5,39,30,10],[0,29.5,60,7.5],-40],['Datavalley','Intern, 2025','#00845a','#fff',J.dv,[64,39,30,10],[56,38.5,44,7.5],-150],['ShortLab','Go','#ffc21a','#101114',P[0],[3.9,50.5,39,10],[0,46.5,42,7.5],30],['Agentic Tree','LangGraph','#ff8a1f','#101114',P[1],[62,50.5,34,10],[54,47.5,46,7.5],-60],['Traffic Signals','YOLOv8','#00b3c4','#101114',P[2],[3.9,62,27,10],[0,56.5,44,7.5],50],['Backend developer, Digno Solutions','now','#ff3d1f','#fff',J.now,[38,80,50,12],[4,83,88,10],90]];
+const els=B.map((b,i)=>{const e=document.createElement(b[4]?'button':'div');e.className='b';e.innerHTML=b[0]+(b[1]?`<small>${b[1]}</small>`:'')+'<i class="f"></i><i class="u"></i><i class="o"></i><i class="p"></i><i class="q"></i>';e.style.cssText=`--c:${b[2]};color:${b[3]};--d:${1.6+i*.45}s;--th:${[60,44,38,38,56,48,44,70][i]}px`;if(b[4])e.onclick=()=>open(b,e);s.append(e);return e});
+const me=new Image;me.id='me';me.src='me.webp';me.alt='Satish Reddy';s.insertBefore(me,els[7]);const tip=document.createElement('p');tip.id='tip';tip.textContent='Every bar is something I’ve worked on. Tap one to follow it.';s.append(tip);
+let ph,mx=0,my=0,tx=0,ty=0,t0=performance.now();
+const lay=()=>{ph=innerWidth<760;els.forEach((e,i)=>{const n=e.querySelector('small');if(n)n.hidden=ph&&i>3&&i<7});els.forEach((e,i)=>{const p=B[i][ph?6:5];e.style.left=p[0]+'%';e.style.top=p[1]+'%';e.style.width=p[2]+'%';e.style.height=p[3]+'%'});els[0].style.fontSize=ph?'12vw':'min(4.4vw,8vh)';els[7].style.fontSize=ph?'4.35vw':'min(2.5vw,4.6vh)';if(ph)els.slice(1,7).forEach(e=>{e.style.fontSize='17px'});me.style.cssText=ph?'height:41%;left:50%;bottom:-1%':'height:76%;left:47%;bottom:-2%';tip.style.cssText=ph?'display:none':'left:5.4vw;top:76%'};
+const ease=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),4);
+const f=now=>{requestAnimationFrame(f);if(scrollY>innerHeight*1.9)return;const sc=calm?0:Math.min(1.1,scrollY/innerHeight/.75);const t=calm?9:(now-t0)/1000;if(!calm&&!tx&&!ty){mx+=(Math.sin(t*.5)*.45-mx)*.03;my+=(Math.cos(t*.4)*.3-my)*.03}else{mx+=(tx-mx)*.06;my+=(ty-my)*.06}s.style.transform=`scale(${ph?.93:.97}) translateZ(${sc*sc*520}px) rotateY(${(ph?-3:-7)+mx*(ph?5:9)+sc*16}deg) rotateX(${7-my*6-sc*5}deg)`;els.forEach((e,i)=>{const k=ease((t-.15-i*.13)/.7),dir=i%2?1:-1;e.style.transform=`translate3d(${(1-k)*dir*110+sc*sc*dir*(24+i*7)}vw,${sc*sc*(i-4)*3}vh,${B[i][7]*1.3+Math.sin(t*.8+i*1.7)*14*(calm?0:1)}px) rotateX(${(1-k)*90}deg)`});const k=ease((t-.7)/.9);me.style.transform=`translate3d(-50%,${(1-k)*100}%,60px)`;tip.style.opacity=ease((t-1.8)/.6)};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1}});addEventListener('resize',lay);lay();requestAnimationFrame(f);
+let from;const open=(b,e)=>{const ci=P.indexOf(b[4]);const r=e.getBoundingClientRect(),p=b[4];from=e;d.style.cssText=`background:${b[2]};color:${b[3]};--t:${Math.max(0,r.top)}px;--l:${Math.max(0,r.left)}px;--b:${Math.max(0,innerHeight-r.bottom)}px;--r:${Math.max(0,innerWidth-r.right)}px`;d.innerHTML=`<button id="x">Close</button><div class="in"><div><h2>${p.head}</h2><p>${p.text}</p>${p.tech?`<p><b>${p.tech}</b></p><div class="go">${LINKS(p)}</div>`:''}</div><div>${p.steps.map((x,i)=>`<div class="st" style="margin-left:${i*7}%;--d:${.4+i*.16}s">${x}</div>`).join('')}</div></div>`;if(ci>=0)d.innerHTML='';d.offsetWidth;d.classList.add('on');if(ci>=0){setTimeout(()=>{const c=document.querySelectorAll('.case')[ci];c.scrollIntoView({behavior:'instant'});d.style.transition='opacity .3s';d.style.opacity=0;setTimeout(()=>{d.classList.remove('on');d.style.cssText=''},320);c.querySelector('a').focus({preventScroll:true})},calm?0:600);return}document.documentElement.style.overflow='hidden';const x=document.getElementById('x');x.onclick=close;x.focus()};const close=()=>{d.classList.remove('on');document.documentElement.style.overflow='';from?.focus()};addEventListener('keydown',e=>e.key==='Escape'&&close());
+}</script><script>
+// Visitor counter: same shared counter as the previous site, which had reached 3,388
+(async()=>{const el=document.getElementById('vis'),past=3388,key='satish-portfolio-counter-offset';try{const r=await fetch('https://abacus.jasoncameron.dev/hit/satishreddy-portfolio/page-views',{cache:'no-store'});if(!r.ok)throw 0;const n=Number((await r.json()).value);if(!Number.isFinite(n)||n<0)throw 0;let off=Math.max(0,past-n);try{const v=localStorage.getItem(key);if(v!==null&&Number(v)>=0)off=Number(v);else localStorage.setItem(key,off)}catch{}el.textContent=Math.max(past,n+off).toLocaleString('en-IN')+' visitors'}catch{el.textContent=past.toLocaleString('en-IN')+'+ visitors'}el.hidden=false})();
+</script></body></html>
